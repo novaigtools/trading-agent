@@ -1,54 +1,9 @@
 {
  "started_utc": "2026-11-09T07:14:12+00:00",
- "open": {
-  "ARBUSDT": {
-   "entry_price": 0.1167,
-   "stop_loss": 0.1128109725,
-   "take_profit": 0.124478055,
-   "peak_price": 0.1181,
-   "trail_pct": 0.033325,
-   "stop_pct": 0.0333,
-   "tp_pct": 0.0667,
-   "opened_at": "2026-12-02T04:13:13+00:00",
-   "checked_ms": 1796204700000,
-   "cohort": "score:6",
-   "score": 6,
-   "regime": "NEUTRAL",
-   "btc_24h": -1.11,
-   "signals": "vol 2.3x avg (+4); 15M MACD hist +0.0001 (+2); ExtFear 12 confirmed by green 15M (gate passed)"
-  },
-  "FLOKIUSDT": {
-   "entry_price": 1.651e-05,
-   "stop_loss": 1.609725e-05,
-   "take_profit": 1.73355e-05,
-   "peak_price": 1.667e-05,
-   "trail_pct": 0.025,
-   "stop_pct": 0.025,
-   "tp_pct": 0.05,
-   "opened_at": "2026-12-02T04:13:13+00:00",
-   "checked_ms": 1796204700000,
-   "cohort": "score:6",
-   "score": 6,
-   "regime": "NEUTRAL",
-   "btc_24h": -1.11,
-   "signals": "vol 2.4x avg (+4); BB upper breakout w/ volume (+2); ExtFear 12 confirmed by green 15M (gate passed)"
-  },
-  "HYPEUSDT": {
-   "entry_price": 66.97,
-   "stop_loss": 64.6695805,
-   "take_profit": 71.57083899999999,
-   "peak_price": 68.01,
-   "trail_pct": 0.034350000000000006,
-   "stop_pct": 0.0344,
-   "tp_pct": 0.0687,
-   "opened_at": "2026-12-02T04:13:13+00:00",
-   "checked_ms": 1796204700000,
-   "cohort": "score:6",
-   "score": 6,
-   "regime": "NEUTRAL",
-   "btc_24h": -1.11,
-   "signals": "vol 2.4x avg (+4); 15M MACD hist +0.0088 (+2); ExtFear 12 confirmed by green 15M (gate passed)"
-  }
- },
- "last_closed": {}
+ "open": {},
+ "last_closed": {
+  "ARBUSDT": "2026-12-03T06:15:00+00:00",
+  "FLOKIUSDT": "2026-12-02T18:45:00+00:00",
+  "HYPEUSDT": "2026-12-02T23:30:00+00:00"
+ }
 }
