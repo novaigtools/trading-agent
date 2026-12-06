@@ -10,7 +10,7 @@
       "take_profit": 73.39914,
       "opened_at": "2026-12-06T12:34:24.302816+00:00",
       "is_penny": false,
-      "peak_price": 62.11,
+      "peak_price": 62.23,
       "trail_pct": 0.0491
     },
     "NEARUSDT": {
@@ -20,7 +20,7 @@
       "take_profit": 3.744696,
       "opened_at": "2026-12-06T12:34:26.314786+00:00",
       "is_penny": false,
-      "peak_price": 3.001,
+      "peak_price": 3.015,
       "trail_pct": 0.066275
     },
     "DOGEUSDT": {
@@ -40,7 +40,7 @@
       "take_profit": 6.136195,
       "opened_at": "2026-12-06T12:34:29.265727+00:00",
       "is_penny": false,
-      "peak_price": 5.729,
+      "peak_price": 5.743,
       "trail_pct": 0.044375
     }
   },
