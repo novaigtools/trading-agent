@@ -30,7 +30,7 @@
       "take_profit": 0.05872621,
       "opened_at": "2026-12-06T12:34:27.449615+00:00",
       "is_penny": false,
-      "peak_price": 0.04927,
+      "peak_price": 0.04967,
       "trail_pct": 0.05265
     },
     "AVAXUSDT": {
@@ -40,7 +40,7 @@
       "take_profit": 6.136195,
       "opened_at": "2026-12-06T12:34:29.265727+00:00",
       "is_penny": false,
-      "peak_price": 5.717,
+      "peak_price": 5.729,
       "trail_pct": 0.044375
     }
   },
