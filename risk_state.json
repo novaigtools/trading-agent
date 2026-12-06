@@ -1,8 +1,49 @@
 {
   "experiment_start": "2026-07-15",
   "starting_balance": 500.0,
-  "cash": 4856.9021,
-  "open_positions": {},
+  "cash": -0.0,
+  "open_positions": {
+    "SOLUSDT": {
+      "entry_price": 61.35,
+      "quantity": 23.750133,
+      "stop_loss": 58.337715,
+      "take_profit": 73.39914,
+      "opened_at": "2026-12-06T12:34:24.302816+00:00",
+      "is_penny": false,
+      "peak_price": 61.35,
+      "trail_pct": 0.0491
+    },
+    "NEARUSDT": {
+      "entry_price": 2.96,
+      "quantity": 371.372001,
+      "stop_loss": 2.763826,
+      "take_profit": 3.744696,
+      "opened_at": "2026-12-06T12:34:26.314786+00:00",
+      "is_penny": false,
+      "peak_price": 2.96,
+      "trail_pct": 0.066275
+    },
+    "DOGEUSDT": {
+      "entry_price": 0.04851,
+      "quantity": 28524.691549,
+      "stop_loss": 0.04595595,
+      "take_profit": 0.05872621,
+      "opened_at": "2026-12-06T12:34:27.449615+00:00",
+      "is_penny": false,
+      "peak_price": 0.04851,
+      "trail_pct": 0.05265
+    },
+    "AVAXUSDT": {
+      "entry_price": 5.636,
+      "quantity": 162.675213,
+      "stop_loss": 5.3859025,
+      "take_profit": 6.136195,
+      "opened_at": "2026-12-06T12:34:29.265727+00:00",
+      "is_penny": false,
+      "peak_price": 5.636,
+      "trail_pct": 0.044375
+    }
+  },
   "day": {
     "date": "2026-12-06",
     "open_equity": 4856.9
