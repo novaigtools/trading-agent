@@ -1,7 +1,7 @@
 {
   "experiment_start": "2026-07-15",
   "starting_balance": 500.0,
-  "cash": 500.0,
+  "cash": 1523.8726,
   "open_positions": {
     "SOLUSDT": {
       "entry_price": 61.35,
@@ -12,16 +12,6 @@
       "is_penny": false,
       "peak_price": 62.9,
       "trail_pct": 0.0491
-    },
-    "NEARUSDT": {
-      "entry_price": 2.96,
-      "quantity": 371.372001,
-      "stop_loss": 2.763826,
-      "take_profit": 3.744696,
-      "opened_at": "2026-12-06T12:34:26.314786+00:00",
-      "is_penny": false,
-      "peak_price": 3.025,
-      "trail_pct": 0.066275
     },
     "DOGEUSDT": {
       "entry_price": 0.04851,
