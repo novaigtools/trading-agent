@@ -1,23 +1,6 @@
 {
  "started_utc": "2026-11-09T07:14:12+00:00",
  "open": {
-  "FILUSDT": {
-   "entry_price": 0.4026,
-   "stop_loss": 0.40319953,
-   "take_profit": 0.44551716,
-   "peak_price": 0.4259,
-   "trail_pct": 0.0533,
-   "stop_pct": 0.0533,
-   "tp_pct": 0.1066,
-   "opened_at": "2026-12-06T10:54:36+00:00",
-   "checked_ms": 1796652900000,
-   "cohort": "score:7",
-   "score": 7,
-   "regime": "BEAR",
-   "btc_24h": 3.32,
-   "signals": "vol 3.7x avg (+4); 15M MACD hist +0.0005 (+2); 15M EMA20>EMA50 trend up (+2); bearish news backdrop (-1); ExtFear 8 confirmed by green 15M (gate passed)",
-   "trailing": true
-  },
   "ADAUSDT": {
    "entry_price": 0.127,
    "stop_loss": 0.12613337,
@@ -27,7 +10,7 @@
    "stop_pct": 0.048,
    "tp_pct": 0.1922,
    "opened_at": "2026-12-06T12:34:31+00:00",
-   "checked_ms": 1796652900000,
+   "checked_ms": 1796661900000,
    "cohort": "gate:other",
    "score": 10,
    "regime": "NEUTRAL",
@@ -44,7 +27,7 @@
    "stop_pct": 0.0623,
    "tp_pct": 0.2492,
    "opened_at": "2026-12-06T12:34:31+00:00",
-   "checked_ms": 1796652900000,
+   "checked_ms": 1796661900000,
    "cohort": "gate:other",
    "score": 10,
    "regime": "NEUTRAL",
@@ -60,7 +43,7 @@
    "stop_pct": 0.0549,
    "tp_pct": 0.2198,
    "opened_at": "2026-12-06T12:34:31+00:00",
-   "checked_ms": 1796652900000,
+   "checked_ms": 1796661900000,
    "cohort": "gate:other",
    "score": 10,
    "regime": "NEUTRAL",
@@ -76,29 +59,12 @@
    "stop_pct": 0.0462,
    "tp_pct": 0.0925,
    "opened_at": "2026-12-06T12:34:31+00:00",
-   "checked_ms": 1796652900000,
+   "checked_ms": 1796661900000,
    "cohort": "gate:other",
    "score": 9,
    "regime": "NEUTRAL",
    "btc_24h": 9.83,
    "signals": "vol 2.6x avg (+4); 15M MACD hist +0.0128 (+2); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); bearish news backdrop (-1); ExtFear 8 confirmed by green 15M (gate passed)"
-  },
-  "XRPUSDT": {
-   "entry_price": 0.7711,
-   "stop_loss": 0.77802225,
-   "take_profit": 0.8432364050000001,
-   "peak_price": 0.8162,
-   "trail_pct": 0.046775000000000004,
-   "stop_pct": 0.0468,
-   "tp_pct": 0.0936,
-   "opened_at": "2026-12-06T12:34:31+00:00",
-   "checked_ms": 1796652900000,
-   "cohort": "gate:other",
-   "score": 9,
-   "regime": "NEUTRAL",
-   "btc_24h": 9.83,
-   "signals": "vol 2.6x avg (+4); 15M MACD hist +0.0019 (+2); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); bearish news backdrop (-1); ExtFear 8 confirmed by green 15M (gate passed)",
-   "trailing": true
   }
  },
  "last_closed": {
@@ -108,6 +74,8 @@
   "BCHUSDT": "2026-12-07T06:45:00+00:00",
   "UNIUSDT": "2026-12-07T13:45:00+00:00",
   "PEPEUSDT": "2026-12-07T14:15:00+00:00",
-  "WIFUSDT": "2026-12-07T13:00:00+00:00"
+  "WIFUSDT": "2026-12-07T13:00:00+00:00",
+  "FILUSDT": "2026-12-07T14:45:00+00:00",
+  "XRPUSDT": "2026-12-07T14:45:00+00:00"
  }
 }
