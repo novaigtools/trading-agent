@@ -10,45 +10,13 @@
    "stop_pct": 0.048,
    "tp_pct": 0.1922,
    "opened_at": "2026-12-06T12:34:31+00:00",
-   "checked_ms": 1796666400000,
+   "checked_ms": 1796719500000,
    "cohort": "gate:other",
    "score": 10,
    "regime": "NEUTRAL",
    "btc_24h": 9.83,
    "signals": "vol 2.8x avg (+4); 15M MACD hist +0.0003 (+2); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); MOMENTUM OVERRIDE: 24h +8.36% on 2.8x vol (+4); bearish news backdrop (-1); ExtFear 8 confirmed by green 15M (gate passed)",
    "trailing": true
-  },
-  "ENAUSDT": {
-   "entry_price": 0.0937,
-   "stop_loss": 0.08786249,
-   "take_profit": 0.11705004000000002,
-   "peak_price": 0.0956,
-   "trail_pct": 0.0623,
-   "stop_pct": 0.0623,
-   "tp_pct": 0.2492,
-   "opened_at": "2026-12-06T12:34:31+00:00",
-   "checked_ms": 1796666400000,
-   "cohort": "gate:other",
-   "score": 10,
-   "regime": "NEUTRAL",
-   "btc_24h": 9.83,
-   "signals": "vol 3.1x avg (+4); 15M MACD hist +0.0003 (+2); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); MOMENTUM OVERRIDE: 24h +11.02% on 3.1x vol (+4); bearish news backdrop (-1); ExtFear 8 confirmed by green 15M (gate passed)"
-  },
-  "PENGUUSDT": {
-   "entry_price": 0.00356,
-   "stop_loss": 0.0033643779999999995,
-   "take_profit": 0.004342487999999999,
-   "peak_price": 0.003609,
-   "trail_pct": 0.05495,
-   "stop_pct": 0.0549,
-   "tp_pct": 0.2198,
-   "opened_at": "2026-12-06T12:34:31+00:00",
-   "checked_ms": 1796666400000,
-   "cohort": "gate:other",
-   "score": 10,
-   "regime": "NEUTRAL",
-   "btc_24h": 9.83,
-   "signals": "vol 2.4x avg (+4); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); MOMENTUM OVERRIDE: 24h +8.27% on 2.4x vol (+4); bearish news backdrop (-1); ExtFear 8 confirmed by green 15M (gate passed)"
   },
   "LINKUSDT": {
    "entry_price": 7.576,
@@ -59,12 +27,28 @@
    "stop_pct": 0.0462,
    "tp_pct": 0.0925,
    "opened_at": "2026-12-06T12:34:31+00:00",
-   "checked_ms": 1796666400000,
+   "checked_ms": 1796719500000,
    "cohort": "gate:other",
    "score": 9,
    "regime": "NEUTRAL",
    "btc_24h": 9.83,
    "signals": "vol 2.6x avg (+4); 15M MACD hist +0.0128 (+2); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); bearish news backdrop (-1); ExtFear 8 confirmed by green 15M (gate passed)"
+  },
+  "BCHUSDT": {
+   "entry_price": 190.8,
+   "stop_loss": 184.03137,
+   "take_profit": 204.33726000000001,
+   "peak_price": 190.8,
+   "trail_pct": 0.035475000000000007,
+   "stop_pct": 0.0355,
+   "tp_pct": 0.071,
+   "opened_at": "2026-12-08T08:54:53+00:00",
+   "checked_ms": 1796720093818,
+   "cohort": "gate:other",
+   "score": 10,
+   "regime": "NEUTRAL",
+   "btc_24h": 0.48,
+   "signals": "vol 6.3x avg (+4); 15M MACD hist +0.3738 (+2); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); ExtFear 7 confirmed by green 15M (gate passed)"
   }
  },
  "last_closed": {
@@ -76,6 +60,8 @@
   "PEPEUSDT": "2026-12-07T14:15:00+00:00",
   "WIFUSDT": "2026-12-07T13:00:00+00:00",
   "FILUSDT": "2026-12-07T14:45:00+00:00",
-  "XRPUSDT": "2026-12-07T14:45:00+00:00"
+  "XRPUSDT": "2026-12-07T14:45:00+00:00",
+  "ENAUSDT": "2026-12-08T01:15:00+00:00",
+  "PENGUUSDT": "2026-12-08T05:45:00+00:00"
  }
 }
