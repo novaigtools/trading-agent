@@ -27,11 +27,11 @@
     "AVAXUSDT": {
       "entry_price": 5.636,
       "quantity": 162.675213,
-      "stop_loss": 5.55887062,
+      "stop_loss": 5.5617375,
       "take_profit": 6.136195,
       "opened_at": "2026-12-06T12:34:29.265727+00:00",
       "is_penny": false,
-      "peak_price": 5.817,
+      "peak_price": 5.82,
       "trail_pct": 0.044375,
       "trailing": true
     }
