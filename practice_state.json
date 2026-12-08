@@ -10,29 +10,13 @@
    "stop_pct": 0.048,
    "tp_pct": 0.1922,
    "opened_at": "2026-12-06T12:34:31+00:00",
-   "checked_ms": 1796726700000,
+   "checked_ms": 1796739300000,
    "cohort": "gate:other",
    "score": 10,
    "regime": "NEUTRAL",
    "btc_24h": 9.83,
    "signals": "vol 2.8x avg (+4); 15M MACD hist +0.0003 (+2); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); MOMENTUM OVERRIDE: 24h +8.36% on 2.8x vol (+4); bearish news backdrop (-1); ExtFear 8 confirmed by green 15M (gate passed)",
    "trailing": true
-  },
-  "LINKUSDT": {
-   "entry_price": 7.576,
-   "stop_loss": 7.22561,
-   "take_profit": 8.27678,
-   "peak_price": 7.762,
-   "trail_pct": 0.04625,
-   "stop_pct": 0.0462,
-   "tp_pct": 0.0925,
-   "opened_at": "2026-12-06T12:34:31+00:00",
-   "checked_ms": 1796726700000,
-   "cohort": "gate:other",
-   "score": 9,
-   "regime": "NEUTRAL",
-   "btc_24h": 9.83,
-   "signals": "vol 2.6x avg (+4); 15M MACD hist +0.0128 (+2); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); bearish news backdrop (-1); ExtFear 8 confirmed by green 15M (gate passed)"
   },
   "BCHUSDT": {
    "entry_price": 190.8,
@@ -43,7 +27,7 @@
    "stop_pct": 0.0355,
    "tp_pct": 0.071,
    "opened_at": "2026-12-08T08:54:53+00:00",
-   "checked_ms": 1796726700000,
+   "checked_ms": 1796739300000,
    "cohort": "gate:other",
    "score": 10,
    "regime": "NEUTRAL",
@@ -54,12 +38,12 @@
    "entry_price": 1.108,
    "stop_loss": 1.0735966000000001,
    "take_profit": 1.1768068,
-   "peak_price": 1.108,
+   "peak_price": 1.113,
    "trail_pct": 0.03105,
    "stop_pct": 0.0311,
    "tp_pct": 0.0621,
    "opened_at": "2026-12-08T10:59:06+00:00",
-   "checked_ms": 1796727546843,
+   "checked_ms": 1796739300000,
    "cohort": "score:7",
    "score": 7,
    "regime": "NEUTRAL",
@@ -78,6 +62,7 @@
   "FILUSDT": "2026-12-07T14:45:00+00:00",
   "XRPUSDT": "2026-12-07T14:45:00+00:00",
   "ENAUSDT": "2026-12-08T01:15:00+00:00",
-  "PENGUUSDT": "2026-12-08T05:45:00+00:00"
+  "PENGUUSDT": "2026-12-08T05:45:00+00:00",
+  "LINKUSDT": "2026-12-08T12:45:00+00:00"
  }
 }
