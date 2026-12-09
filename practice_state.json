@@ -1,40 +1,6 @@
 {
  "started_utc": "2026-11-09T07:14:12+00:00",
- "open": {
-  "ADAUSDT": {
-   "entry_price": 0.127,
-   "stop_loss": 0.12613337,
-   "take_profit": 0.1514094,
-   "peak_price": 0.1325,
-   "trail_pct": 0.048049999999999995,
-   "stop_pct": 0.048,
-   "tp_pct": 0.1922,
-   "opened_at": "2026-12-06T12:34:31+00:00",
-   "checked_ms": 1796751900000,
-   "cohort": "gate:other",
-   "score": 10,
-   "regime": "NEUTRAL",
-   "btc_24h": 9.83,
-   "signals": "vol 2.8x avg (+4); 15M MACD hist +0.0003 (+2); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); MOMENTUM OVERRIDE: 24h +8.36% on 2.8x vol (+4); bearish news backdrop (-1); ExtFear 8 confirmed by green 15M (gate passed)",
-   "trailing": true
-  },
-  "RENDERUSDT": {
-   "entry_price": 1.108,
-   "stop_loss": 1.0735966000000001,
-   "take_profit": 1.1768068,
-   "peak_price": 1.113,
-   "trail_pct": 0.03105,
-   "stop_pct": 0.0311,
-   "tp_pct": 0.0621,
-   "opened_at": "2026-12-08T10:59:06+00:00",
-   "checked_ms": 1796751900000,
-   "cohort": "score:7",
-   "score": 7,
-   "regime": "NEUTRAL",
-   "btc_24h": -0.24,
-   "signals": "vol 2.8x avg (+4); 15M MACD hist +0.0004 (+2); 15M EMA20>EMA50 trend up (+2); bearish news backdrop (-1); ExtFear 7 confirmed by green 15M (gate passed)"
-  }
- },
+ "open": {},
  "last_closed": {
   "ARBUSDT": "2026-12-03T06:15:00+00:00",
   "FLOKIUSDT": "2026-12-02T18:45:00+00:00",
@@ -47,6 +13,8 @@
   "XRPUSDT": "2026-12-07T14:45:00+00:00",
   "ENAUSDT": "2026-12-08T01:15:00+00:00",
   "PENGUUSDT": "2026-12-08T05:45:00+00:00",
-  "LINKUSDT": "2026-12-08T12:45:00+00:00"
+  "LINKUSDT": "2026-12-08T12:45:00+00:00",
+  "ADAUSDT": "2026-12-09T02:45:00+00:00",
+  "RENDERUSDT": "2026-12-08T21:15:00+00:00"
  }
 }
