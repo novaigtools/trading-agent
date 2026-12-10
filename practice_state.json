@@ -1,6 +1,23 @@
 {
  "started_utc": "2026-11-09T07:14:12+00:00",
- "open": {},
+ "open": {
+  "XPLUSDT": {
+   "entry_price": 0.02495,
+   "stop_loss": 0.023495415,
+   "take_profit": 0.027859170000000003,
+   "peak_price": 0.02495,
+   "trail_pct": 0.0583,
+   "stop_pct": 0.0583,
+   "tp_pct": 0.1166,
+   "opened_at": "2026-12-10T17:53:05+00:00",
+   "checked_ms": 1796925185723,
+   "cohort": "score:6",
+   "score": 6,
+   "regime": "BEAR",
+   "btc_24h": -4.69,
+   "signals": "vol 2.8x avg (+4); 15M MACD hist +0.0001 (+2); BB upper breakout w/ volume (+2); EMA20<EMA50 on both TFs (-2); ExtFear 5 confirmed by green 15M (gate passed)"
+  }
+ },
  "last_closed": {
   "HYPEUSDT": "2026-12-07T13:15:00+00:00",
   "BCHUSDT": "2026-12-08T15:30:00+00:00",
