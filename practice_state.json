@@ -1,21 +1,21 @@
 {
  "started_utc": "2026-11-09T07:14:12+00:00",
  "open": {
-  "ALGOUSDT": {
-   "entry_price": 0.1028,
-   "stop_loss": 0.09730534,
-   "take_profit": 0.12477864,
-   "peak_price": 0.1028,
-   "trail_pct": 0.05345,
-   "stop_pct": 0.0534,
-   "tp_pct": 0.2138,
-   "opened_at": "2026-12-10T21:24:57+00:00",
-   "checked_ms": 1796937897278,
-   "cohort": "gate:bear",
-   "score": 10,
+  "RWUSDUSDT": {
+   "entry_price": 1.0002,
+   "stop_loss": 0.9751949999999999,
+   "take_profit": 1.05021,
+   "peak_price": 1.0002,
+   "trail_pct": 0.025,
+   "stop_pct": 0.025,
+   "tp_pct": 0.05,
+   "opened_at": "2026-12-11T01:58:54+00:00",
+   "checked_ms": 1796954334547,
+   "cohort": "score:6",
+   "score": 6,
    "regime": "BEAR",
-   "btc_24h": -6.3,
-   "signals": "vol 2.3x avg (+4); 15M MACD hist +0.0004 (+2); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); MOMENTUM OVERRIDE: 24h +9.36% on 2.3x vol (+4); ExtFear 5 confirmed by green 15M (gate passed)"
+   "btc_24h": -3.33,
+   "signals": "vol 2.4x avg (+4); 15M EMA20>EMA50 trend up (+2); ExtFear 5 confirmed by green 15M (gate passed)"
   }
  },
  "last_closed": {
@@ -31,6 +31,7 @@
   "LINKUSDT": "2026-12-08T12:45:00+00:00",
   "ADAUSDT": "2026-12-09T02:45:00+00:00",
   "RENDERUSDT": "2026-12-08T21:15:00+00:00",
-  "XPLUSDT": "2026-12-10T20:15:00+00:00"
+  "XPLUSDT": "2026-12-10T20:15:00+00:00",
+  "ALGOUSDT": "2026-12-10T22:45:00+00:00"
  }
 }
