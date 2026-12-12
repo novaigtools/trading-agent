@@ -288,3 +288,5 @@ timestamp,symbol,action,price,quantity,value_usd,reason,confidence,trade_type,mo
 2026-12-07 16:57:52,NEARUSDT,SELL,2.757,371.372001,1023.87,Automated STOP LOSS triggered,10,intraday,PAPER
 2026-12-08 14:18:32,SOLUSDT,SELL,59.83,23.750133,1420.97,Stale exit (held > 48h, not in profit),10,intraday,PAPER
 2026-12-08 16:47:18,DOGEUSDT,SELL,0.04804,28524.691549,1370.33,Stale exit (held > 48h, not in profit),10,intraday,PAPER
+2026-12-12 03:44:21,UNIUSDT,BUY,3.801,412.944499,1569.6,"RULES: vol 2.5x avg (+4); 15M MACD hist +0.0009 (+2); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); ExtFear 7 confirmed by green 15M (gate passed). Score 10/10 (>= 8). Tier standard: stop 2.7% = 2.5x ATR(1.08%), TP 5.4%.",10,intraday,PAPER
+2026-12-12 03:44:23,ENAUSDT,BUY,0.1008,15571.448932,1569.6,"RULES: vol 5.2x avg (+4); 15M MACD hist +0.0003 (+2); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); ExtFear 7 confirmed by green 15M (gate passed). Score 10/10 (>= 8). Tier standard: stop 3.7% = 2.5x ATR(1.49%), TP 7.5%.",10,intraday,PAPER

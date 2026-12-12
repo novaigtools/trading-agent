@@ -1,7 +1,7 @@
 {
   "experiment_start": "2026-07-15",
   "starting_balance": 500.0,
-  "cash": 4315.1693,
+  "cash": 1175.9652,
   "open_positions": {
     "AVAXUSDT": {
       "entry_price": 5.636,
@@ -13,6 +13,26 @@
       "peak_price": 5.82,
       "trail_pct": 0.044375,
       "trailing": true
+    },
+    "UNIUSDT": {
+      "entry_price": 3.801,
+      "quantity": 412.944499,
+      "stop_loss": 3.6979929,
+      "take_profit": 4.0070142,
+      "opened_at": "2026-12-12T03:44:21.761464+00:00",
+      "is_penny": false,
+      "peak_price": 3.801,
+      "trail_pct": 0.0271
+    },
+    "ENAUSDT": {
+      "entry_price": 0.1008,
+      "quantity": 15571.448932,
+      "stop_loss": 0.09704268,
+      "take_profit": 0.10831464,
+      "opened_at": "2026-12-12T03:44:23.401225+00:00",
+      "is_penny": false,
+      "peak_price": 0.1008,
+      "trail_pct": 0.037275
     }
   },
   "day": {
