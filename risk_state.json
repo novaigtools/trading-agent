@@ -21,7 +21,7 @@
       "take_profit": 4.0070142,
       "opened_at": "2026-12-12T03:44:21.761464+00:00",
       "is_penny": false,
-      "peak_price": 3.801,
+      "peak_price": 3.805,
       "trail_pct": 0.0271
     },
     "ENAUSDT": {
@@ -31,7 +31,7 @@
       "take_profit": 0.10831464,
       "opened_at": "2026-12-12T03:44:23.401225+00:00",
       "is_penny": false,
-      "peak_price": 0.1008,
+      "peak_price": 0.1015,
       "trail_pct": 0.037275
     }
   },
