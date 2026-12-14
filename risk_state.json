@@ -1,7 +1,7 @@
 {
   "experiment_start": "2026-07-15",
   "starting_balance": 500.0,
-  "cash": 1175.9652,
+  "cash": 1675.9652,
   "open_positions": {
     "AVAXUSDT": {
       "entry_price": 5.636,
@@ -37,11 +37,11 @@
     }
   },
   "day": {
-    "date": "2026-12-13",
-    "open_equity": 5259.33
+    "date": "2026-12-14",
+    "open_equity": 5732.01
   },
-  "total_deposited": 5500.0,
-  "deposits_applied": 10,
+  "total_deposited": 6000.0,
+  "deposits_applied": 11,
   "deposits": [
     {
       "date": "2026-10-05",
@@ -81,6 +81,10 @@
     },
     {
       "date": "2026-12-07",
+      "amount": 500.0
+    },
+    {
+      "date": "2026-12-14",
       "amount": 500.0
     }
   ]
