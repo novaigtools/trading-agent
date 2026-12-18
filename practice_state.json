@@ -1,6 +1,23 @@
 {
  "started_utc": "2026-11-09T07:14:12+00:00",
- "open": {},
+ "open": {
+  "ONDOUSDT": {
+   "entry_price": 0.2148,
+   "stop_loss": 0.20764179,
+   "take_profit": 0.22911642000000002,
+   "peak_price": 0.2148,
+   "trail_pct": 0.033325,
+   "stop_pct": 0.0333,
+   "tp_pct": 0.0667,
+   "opened_at": "2026-12-18T17:38:52+00:00",
+   "checked_ms": 1797615532618,
+   "cohort": "gate:btc_down",
+   "score": 10,
+   "regime": "NEUTRAL",
+   "btc_24h": -0.45,
+   "signals": "vol 2.1x avg (+4); 15M MACD hist +0.0008 (+2); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); ExtFear 10 confirmed by green 15M (gate passed)"
+  }
+ },
  "last_closed": {
   "WIFUSDT": "2026-12-12T19:00:00+00:00",
   "KITEUSDT": "2026-12-12T03:30:00+00:00",
