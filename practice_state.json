@@ -3,14 +3,14 @@
  "open": {
   "ONDOUSDT": {
    "entry_price": 0.2148,
-   "stop_loss": 0.21779188,
+   "stop_loss": 0.21846855,
    "take_profit": 0.22911642000000002,
-   "peak_price": 0.2253,
+   "peak_price": 0.226,
    "trail_pct": 0.033325,
    "stop_pct": 0.0333,
    "tp_pct": 0.0667,
    "opened_at": "2026-12-18T17:38:52+00:00",
-   "checked_ms": 1797645600000,
+   "checked_ms": 1797669900000,
    "cohort": "gate:btc_down",
    "score": 10,
    "regime": "NEUTRAL",
@@ -18,38 +18,22 @@
    "signals": "vol 2.1x avg (+4); 15M MACD hist +0.0008 (+2); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); ExtFear 10 confirmed by green 15M (gate passed)",
    "trailing": true
   },
-  "PEPEUSDT": {
-   "entry_price": 3.92e-06,
-   "stop_loss": 4.06e-06,
-   "take_profit": 4.24144e-06,
-   "peak_price": 4.23e-06,
-   "trail_pct": 0.040999999999999995,
-   "stop_pct": 0.041,
-   "tp_pct": 0.082,
-   "opened_at": "2026-12-18T23:43:20+00:00",
-   "checked_ms": 1797645600000,
-   "cohort": "score:6",
-   "score": 6,
-   "regime": "NEUTRAL",
-   "btc_24h": 2.25,
-   "signals": "vol 2.0x avg (+4); 15M EMA20>EMA50 trend up (+2); ExtFear 10 confirmed by green 15M (gate passed)",
-   "trailing": true
-  },
   "RENDERUSDT": {
    "entry_price": 1.061,
-   "stop_loss": 1.02911695,
+   "stop_loss": 1.0708248,
    "take_profit": 1.1247661,
-   "peak_price": 1.076,
+   "peak_price": 1.104,
    "trail_pct": 0.03005,
    "stop_pct": 0.0301,
    "tp_pct": 0.0601,
    "opened_at": "2026-12-19T00:34:35+00:00",
-   "checked_ms": 1797645600000,
+   "checked_ms": 1797669900000,
    "cohort": "score:6",
    "score": 6,
    "regime": "NEUTRAL",
    "btc_24h": 2.84,
-   "signals": "vol 2.5x avg (+4); 15M EMA20>EMA50 trend up (+2); ExtFear 12 confirmed by green 15M (gate passed)"
+   "signals": "vol 2.5x avg (+4); 15M EMA20>EMA50 trend up (+2); ExtFear 12 confirmed by green 15M (gate passed)",
+   "trailing": true
   }
  },
  "last_closed": {
@@ -57,6 +41,7 @@
   "RWUSDUSDT": "2026-12-18T13:45:00+00:00",
   "BONKUSDT": "2026-12-14T00:15:00+00:00",
   "FLOKIUSDT": "2026-12-13T23:30:00+00:00",
-  "DOGEUSDT": "2026-12-14T16:45:00+00:00"
+  "DOGEUSDT": "2026-12-14T16:45:00+00:00",
+  "PEPEUSDT": "2026-12-19T08:00:00+00:00"
  }
 }
