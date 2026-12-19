@@ -6,12 +6,13 @@
     "PEPEUSDT": {
       "entry_price": 4e-06,
       "quantity": 151683383.25,
-      "stop_loss": 3.83e-06,
+      "stop_loss": 3.95e-06,
       "take_profit": 4.33e-06,
       "opened_at": "2026-12-19T00:04:29.788935+00:00",
       "is_penny": true,
-      "peak_price": 4.08e-06,
-      "trail_pct": 0.041725
+      "peak_price": 4.12e-06,
+      "trail_pct": 0.041725,
+      "trailing": true
     }
   },
   "day": {
