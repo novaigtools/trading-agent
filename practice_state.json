@@ -10,7 +10,7 @@
    "stop_pct": 0.025,
    "tp_pct": 0.05,
    "opened_at": "2026-12-20T10:34:40+00:00",
-   "checked_ms": 1797762880381,
+   "checked_ms": 1797764400000,
    "cohort": "score:6",
    "score": 6,
    "regime": "NEUTRAL",
