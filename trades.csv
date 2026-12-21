@@ -296,3 +296,4 @@ timestamp,symbol,action,price,quantity,value_usd,reason,confidence,trade_type,mo
 2026-12-19 00:04:29,PEPEUSDT,BUY,4e-06,151683383.25,606.73,"RULES: vol 2.4x avg (+4); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); ExtFear 12 confirmed by green 15M (gate passed). Score 8/10 (>= 8). Tier penny/trending: stop 4.2% = 2.5x ATR(1.67%), TP 8.3%.",8,intraday,PAPER
 2026-12-19 08:58:45,LTCUSDT,BUY,43.45,13.963948,606.73,"RULES: vol 2.4x avg (+4); 15M MACD hist +0.0195 (+2); 15M EMA20>EMA50 trend up (+2); ExtFear 12 confirmed by green 15M (gate passed). Score 8/10 (>= 8). Tier penny/trending: stop 3.2% = 2.5x ATR(1.26%), TP 6.3%.",8,intraday,PAPER
 2026-12-19 17:34:27,PEPEUSDT,SELL,4.08e-06,151683383.25,618.87,Automated STOP LOSS triggered,10,intraday,PAPER
+2026-12-21 09:55:06,LTCUSDT,SELL,41.73,13.963948,582.72,Automated STOP LOSS triggered,10,intraday,PAPER
