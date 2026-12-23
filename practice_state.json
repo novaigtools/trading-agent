@@ -1,23 +1,6 @@
 {
  "started_utc": "2026-11-09T07:14:12+00:00",
  "open": {
-  "INJUSDT": {
-   "entry_price": 4.898,
-   "stop_loss": 5.0035304,
-   "take_profit": 5.253594799999999,
-   "peak_price": 5.192,
-   "trail_pct": 0.0363,
-   "stop_pct": 0.0363,
-   "tp_pct": 0.0726,
-   "opened_at": "2026-12-22T20:04:23+00:00",
-   "checked_ms": 1797985800000,
-   "cohort": "score:6",
-   "score": 6,
-   "regime": "BEAR",
-   "btc_24h": 0.93,
-   "signals": "vol 2.6x avg (+4); 15M MACD hist +0.0149 (+2); BB upper breakout w/ volume (+2); EMA20<EMA50 on both TFs (-2); ExtFear 12 confirmed by green 15M (gate passed)",
-   "trailing": true
-  },
   "ALGOUSDT": {
    "entry_price": 0.1101,
    "stop_loss": 0.1041628575,
@@ -27,7 +10,7 @@
    "stop_pct": 0.0539,
    "tp_pct": 0.1079,
    "opened_at": "2026-12-23T00:04:25+00:00",
-   "checked_ms": 1797985800000,
+   "checked_ms": 1797987600000,
    "cohort": "score:5",
    "score": 5,
    "regime": "BULL",
@@ -38,12 +21,12 @@
    "entry_price": 3591.68,
    "stop_loss": 3501.888,
    "take_profit": 3771.264,
-   "peak_price": 3591.68,
+   "peak_price": 3592.08,
    "trail_pct": 0.025,
    "stop_pct": 0.025,
    "tp_pct": 0.05,
    "opened_at": "2026-12-23T00:04:25+00:00",
-   "checked_ms": 1797985800000,
+   "checked_ms": 1797987600000,
    "cohort": "score:5",
    "score": 5,
    "regime": "BULL",
@@ -60,6 +43,7 @@
   "NEARUSDT": "2026-12-22T05:30:00+00:00",
   "UNIUSDT": "2026-12-22T05:30:00+00:00",
   "ZECUSDT": "2026-12-22T08:00:00+00:00",
-  "AVAXUSDT": "2026-12-22T15:30:00+00:00"
+  "AVAXUSDT": "2026-12-22T15:30:00+00:00",
+  "INJUSDT": "2026-12-23T00:45:00+00:00"
  }
 }
