@@ -1,19 +1,8 @@
 {
   "experiment_start": "2026-07-15",
   "starting_balance": 500.0,
-  "cash": 4929.387,
-  "open_positions": {
-    "UNIUSDT": {
-      "entry_price": 4.402,
-      "quantity": 298.948567,
-      "stop_loss": 4.2534325,
-      "take_profit": 4.699135,
-      "opened_at": "2026-12-22T21:34:24.148513+00:00",
-      "is_penny": false,
-      "peak_price": 4.529,
-      "trail_pct": 0.03375
-    }
-  },
+  "cash": 6195.1352,
+  "open_positions": {},
   "day": {
     "date": "2026-12-23",
     "open_equity": 6255.67
