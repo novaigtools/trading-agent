@@ -1,18 +1,8 @@
 {
   "experiment_start": "2026-07-15",
   "starting_balance": 500.0,
-  "cash": 4292.574,
+  "cash": 4929.387,
   "open_positions": {
-    "PEPEUSDT": {
-      "entry_price": 4.04e-06,
-      "quantity": 162867771.534653,
-      "stop_loss": 3.91e-06,
-      "take_profit": 4.3e-06,
-      "opened_at": "2026-12-22T20:34:23.703132+00:00",
-      "is_penny": true,
-      "peak_price": 4.13e-06,
-      "trail_pct": 0.032775
-    },
     "UNIUSDT": {
       "entry_price": 4.402,
       "quantity": 298.948567,
