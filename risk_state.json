@@ -20,28 +20,28 @@
       "take_profit": 6.15195,
       "opened_at": "2026-12-24T07:04:22.235483+00:00",
       "is_penny": false,
-      "peak_price": 6.002,
+      "peak_price": 6.013,
       "trail_pct": 0.025
     },
     "APTUSDT": {
       "entry_price": 0.3472,
       "quantity": 5352.939387,
-      "stop_loss": 0.35295,
+      "stop_loss": 0.3532425,
       "take_profit": 0.36456,
       "opened_at": "2026-12-24T07:04:23.428226+00:00",
       "is_penny": false,
-      "peak_price": 0.362,
+      "peak_price": 0.3623,
       "trail_pct": 0.025,
       "trailing": true
     },
     "PUMPUSDT": {
       "entry_price": 0.002853,
       "quantity": 325716.884304,
-      "stop_loss": 0.00291363,
+      "stop_loss": 0.00294799,
       "take_profit": 0.00337396,
       "opened_at": "2026-12-24T07:04:25.412361+00:00",
       "is_penny": true,
-      "peak_price": 0.003053,
+      "peak_price": 0.003089,
       "trail_pct": 0.04565,
       "trailing": true
     }
