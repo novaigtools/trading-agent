@@ -20,17 +20,17 @@
       "take_profit": 6.15195,
       "opened_at": "2026-12-24T07:04:22.235483+00:00",
       "is_penny": false,
-      "peak_price": 5.983,
+      "peak_price": 5.994,
       "trail_pct": 0.025
     },
     "APTUSDT": {
       "entry_price": 0.3472,
       "quantity": 5352.939387,
-      "stop_loss": 0.35139,
+      "stop_loss": 0.3524625,
       "take_profit": 0.36456,
       "opened_at": "2026-12-24T07:04:23.428226+00:00",
       "is_penny": false,
-      "peak_price": 0.3604,
+      "peak_price": 0.3615,
       "trail_pct": 0.025,
       "trailing": true
     },
