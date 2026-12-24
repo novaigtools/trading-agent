@@ -1,7 +1,7 @@
 {
   "experiment_start": "2026-07-15",
   "starting_balance": 500.0,
-  "cash": 5544.646,
+  "cash": 1455.8567,
   "open_positions": {
     "PEPEUSDT": {
       "entry_price": 3.93e-06,
@@ -12,6 +12,36 @@
       "is_penny": true,
       "peak_price": 3.93e-06,
       "trail_pct": 0.02795
+    },
+    "AVAXUSDT": {
+      "entry_price": 5.859,
+      "quantity": 222.047856,
+      "stop_loss": 5.712525,
+      "take_profit": 6.15195,
+      "opened_at": "2026-12-24T07:04:22.235483+00:00",
+      "is_penny": false,
+      "peak_price": 5.859,
+      "trail_pct": 0.025
+    },
+    "APTUSDT": {
+      "entry_price": 0.3472,
+      "quantity": 5352.939387,
+      "stop_loss": 0.33852,
+      "take_profit": 0.36456,
+      "opened_at": "2026-12-24T07:04:23.428226+00:00",
+      "is_penny": false,
+      "peak_price": 0.3472,
+      "trail_pct": 0.025
+    },
+    "PUMPUSDT": {
+      "entry_price": 0.002853,
+      "quantity": 325716.884304,
+      "stop_loss": 0.00272276,
+      "take_profit": 0.00337396,
+      "opened_at": "2026-12-24T07:04:25.412361+00:00",
+      "is_penny": true,
+      "peak_price": 0.002853,
+      "trail_pct": 0.04565
     }
   },
   "day": {
