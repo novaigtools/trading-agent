@@ -20,7 +20,7 @@
       "take_profit": 6.15195,
       "opened_at": "2026-12-24T07:04:22.235483+00:00",
       "is_penny": false,
-      "peak_price": 5.905,
+      "peak_price": 5.929,
       "trail_pct": 0.025
     },
     "APTUSDT": {
@@ -30,7 +30,7 @@
       "take_profit": 0.36456,
       "opened_at": "2026-12-24T07:04:23.428226+00:00",
       "is_penny": false,
-      "peak_price": 0.3509,
+      "peak_price": 0.3512,
       "trail_pct": 0.025
     },
     "PUMPUSDT": {
@@ -40,7 +40,7 @@
       "take_profit": 0.00337396,
       "opened_at": "2026-12-24T07:04:25.412361+00:00",
       "is_penny": true,
-      "peak_price": 0.002903,
+      "peak_price": 0.002913,
       "trail_pct": 0.04565
     }
   },
