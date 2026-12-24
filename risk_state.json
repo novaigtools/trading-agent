@@ -26,12 +26,13 @@
     "APTUSDT": {
       "entry_price": 0.3472,
       "quantity": 5352.939387,
-      "stop_loss": 0.33852,
+      "stop_loss": 0.3487575,
       "take_profit": 0.36456,
       "opened_at": "2026-12-24T07:04:23.428226+00:00",
       "is_penny": false,
-      "peak_price": 0.3575,
-      "trail_pct": 0.025
+      "peak_price": 0.3577,
+      "trail_pct": 0.025,
+      "trailing": true
     },
     "PUMPUSDT": {
       "entry_price": 0.002853,
