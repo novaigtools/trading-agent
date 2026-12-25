@@ -308,3 +308,4 @@ timestamp,symbol,action,price,quantity,value_usd,reason,confidence,trade_type,mo
 2026-12-24 18:21:04,APTUSDT,SELL,0.3543,5352.939387,1896.55,Trailing stop triggered (gains locked),10,intraday,PAPER
 2026-12-24 18:31:03,AVAXUSDT,SELL,5.944,222.047856,1319.85,Trailing stop triggered (gains locked),10,intraday,PAPER
 2026-12-25 03:46:03,PUMPUSDT,SELL,0.003105,325716.884304,1011.35,Trailing stop triggered (gains locked),10,intraday,PAPER
+2026-12-25 05:04:24,ENAUSDT,BUY,0.1357,14003.159239,1900.23,"RULES: vol 2.1x avg (+4); 15M MACD hist +0.0002 (+2); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); MOMENTUM OVERRIDE: 24h +8.9% on 2.1x vol (+4); BTC regime BULL (+1); bearish news backdrop (-1); ExtFear 15 confirmed by green 15M (gate passed). Score 10/10 (>= 8). Tier standard: stop 4.3% = 2.5x ATR(1.71%), momentum runner TP, TP 17.1%.",10,intraday,PAPER
