@@ -1,8 +1,29 @@
 {
   "experiment_start": "2026-07-15",
   "starting_balance": 500.0,
-  "cash": 6225.3231,
-  "open_positions": {},
+  "cash": 3610.6874,
+  "open_positions": {
+    "INJUSDT": {
+      "entry_price": 5.219,
+      "quantity": 250.49202,
+      "stop_loss": 5.0853936,
+      "take_profit": 5.4862128,
+      "opened_at": "2026-12-25T20:04:30.775563+00:00",
+      "is_penny": false,
+      "peak_price": 5.219,
+      "trail_pct": 0.0256
+    },
+    "APTUSDT": {
+      "entry_price": 0.351,
+      "quantity": 3724.552254,
+      "stop_loss": 0.342225,
+      "take_profit": 0.36855,
+      "opened_at": "2026-12-25T20:04:32.736150+00:00",
+      "is_penny": false,
+      "peak_price": 0.351,
+      "trail_pct": 0.025
+    }
+  },
   "day": {
     "date": "2026-12-25",
     "open_equity": 6358.47

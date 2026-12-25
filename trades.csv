@@ -313,3 +313,5 @@ timestamp,symbol,action,price,quantity,value_usd,reason,confidence,trade_type,mo
 2026-12-25 13:04:31,PEPEUSDT,SELL,3.96e-06,165518879.389313,655.45,Automated STOP LOSS triggered,10,intraday,PAPER
 2026-12-25 13:16:04,HYPEUSDT,SELL,69.11,13.398877,926.0,Automated STOP LOSS triggered,10,intraday,PAPER
 2026-12-25 13:26:03,ENAUSDT,SELL,0.1293,14003.159239,1810.61,Automated STOP LOSS triggered,10,intraday,PAPER
+2026-12-25 20:04:30,INJUSDT,BUY,5.219,250.49202,1307.32,"RULES: vol 6.8x avg (+4); 15M MACD hist +0.0049 (+2); 15M EMA20>EMA50 trend up (+2); BTC regime BULL (+1); ExtFear 15 confirmed by green 15M (gate passed). Score 9/10 (>= 8). Tier standard: stop 2.6% = 2.5x ATR(1.02%), TP 5.1%.",9,intraday,PAPER
+2026-12-25 20:04:32,APTUSDT,BUY,0.351,3724.552254,1307.32,"RULES: vol 3.0x avg (+4); 15M MACD hist +0.0003 (+2); BB upper breakout w/ volume (+2); BTC regime BULL (+1); ExtFear 15 confirmed by green 15M (gate passed). Score 9/10 (>= 8). Tier standard: stop 2.5% = 2.5x ATR(0.96%), TP 5.0%.",9,intraday,PAPER
