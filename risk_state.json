@@ -1,7 +1,7 @@
 {
   "experiment_start": "2026-07-15",
   "starting_balance": 500.0,
-  "cash": 3783.3778,
+  "cash": 2833.2634,
   "open_positions": {
     "PEPEUSDT": {
       "entry_price": 3.93e-06,
@@ -22,6 +22,16 @@
       "is_penny": false,
       "peak_price": 0.1359,
       "trail_pct": 0.042675
+    },
+    "HYPEUSDT": {
+      "entry_price": 70.91,
+      "quantity": 13.398877,
+      "stop_loss": 69.13725,
+      "take_profit": 74.4555,
+      "opened_at": "2026-12-25T06:04:23.481891+00:00",
+      "is_penny": true,
+      "peak_price": 70.91,
+      "trail_pct": 0.025
     }
   },
   "day": {
