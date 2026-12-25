@@ -1,7 +1,7 @@
 {
   "experiment_start": "2026-07-15",
   "starting_balance": 500.0,
-  "cash": 3610.6874,
+  "cash": 0.0001,
   "open_positions": {
     "INJUSDT": {
       "entry_price": 5.219,
@@ -22,6 +22,36 @@
       "is_penny": false,
       "peak_price": 0.354,
       "trail_pct": 0.025
+    },
+    "TAOUSDT": {
+      "entry_price": 171.5,
+      "quantity": 10.889778,
+      "stop_loss": 167.2125,
+      "take_profit": 180.075,
+      "opened_at": "2026-12-25T22:04:23.893490+00:00",
+      "is_penny": false,
+      "peak_price": 171.5,
+      "trail_pct": 0.025
+    },
+    "RENDERUSDT": {
+      "entry_price": 1.053,
+      "quantity": 1241.517431,
+      "stop_loss": 1.026675,
+      "take_profit": 1.10565,
+      "opened_at": "2026-12-25T22:04:25.749584+00:00",
+      "is_penny": false,
+      "peak_price": 1.053,
+      "trail_pct": 0.025
+    },
+    "ZECUSDT": {
+      "entry_price": 829.7,
+      "quantity": 0.525217,
+      "stop_loss": 791.5545425,
+      "take_profit": 982.28183,
+      "opened_at": "2026-12-25T22:04:27.565166+00:00",
+      "is_penny": false,
+      "peak_price": 829.7,
+      "trail_pct": 0.045975
     }
   },
   "day": {
