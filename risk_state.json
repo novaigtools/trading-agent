@@ -10,7 +10,7 @@
       "take_profit": 5.4862128,
       "opened_at": "2026-12-25T20:04:30.775563+00:00",
       "is_penny": false,
-      "peak_price": 5.262,
+      "peak_price": 5.282,
       "trail_pct": 0.0256
     },
     "APTUSDT": {
@@ -20,7 +20,7 @@
       "take_profit": 0.36855,
       "opened_at": "2026-12-25T20:04:32.736150+00:00",
       "is_penny": false,
-      "peak_price": 0.3541,
+      "peak_price": 0.3545,
       "trail_pct": 0.025
     },
     "TAOUSDT": {
@@ -30,7 +30,7 @@
       "take_profit": 180.075,
       "opened_at": "2026-12-25T22:04:23.893490+00:00",
       "is_penny": false,
-      "peak_price": 175.7,
+      "peak_price": 175.9,
       "trail_pct": 0.025
     },
     "RENDERUSDT": {
