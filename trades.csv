@@ -320,3 +320,4 @@ timestamp,symbol,action,price,quantity,value_usd,reason,confidence,trade_type,mo
 2026-12-25 22:04:27,ZECUSDT,BUY,829.7,0.525217,435.77,"RULES: vol 2.6x avg (+4); 15M MACD hist +2.9733 (+2); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); MOMENTUM OVERRIDE: 24h +8.37% on 2.6x vol (+4); BTC regime BULL (+1); ExtFear 15 confirmed by green 15M (gate passed). Score 10/10 (>= 8). Tier standard: stop 4.6% = 2.5x ATR(1.84%), momentum runner TP, TP 18.4%.",10,intraday,PAPER
 2026-12-26 07:36:04,RENDERUSDT,SELL,1.026,1241.517431,1273.8,Automated STOP LOSS triggered,10,intraday,PAPER
 2026-12-26 09:56:04,APTUSDT,SELL,0.342,3724.552254,1273.8,Automated STOP LOSS triggered,10,intraday,PAPER
+2026-12-26 18:26:04,TAOUSDT,SELL,180.8,10.889778,1968.87,Automated TAKE PROFIT triggered,10,intraday,PAPER
