@@ -323,3 +323,4 @@ timestamp,symbol,action,price,quantity,value_usd,reason,confidence,trade_type,mo
 2026-12-26 18:26:04,TAOUSDT,SELL,180.8,10.889778,1968.87,Automated TAKE PROFIT triggered,10,intraday,PAPER
 2026-12-27 10:34:33,ENAUSDT,BUY,0.1309,10042.068766,1314.51,"RULES: vol 2.3x avg (+4); 15M MACD hist +0.0002 (+2); 15M EMA20>EMA50 trend up (+2); ExtFear 16 confirmed by green 15M (gate passed). Score 8/10 (>= 8). Tier standard: stop 2.7% = 2.5x ATR(1.08%), TP 5.4%.",8,intraday,PAPER
 2026-12-27 13:41:06,INJUSDT,SELL,5.08,250.49202,1272.5,Automated STOP LOSS triggered,10,intraday,PAPER
+2026-12-27 16:04:22,PUMPUSDT,BUY,0.00333,280393.596683,933.71,"RULES: vol 4.0x avg (+4); 15M EMA20>EMA50 trend up (+2); BB upper breakout w/ volume (+2); MOMENTUM OVERRIDE: 24h +8.66% on 4.0x vol (+4); ExtFear 16 confirmed by green 15M (gate passed). Score 10/10 (>= 8). Tier penny/trending: stop 3.6% = 2.5x ATR(1.42%), momentum runner TP, TP 14.2%.",10,intraday,PAPER
