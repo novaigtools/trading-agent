@@ -1,18 +1,8 @@
 {
   "experiment_start": "2026-07-15",
   "starting_balance": 500.0,
-  "cash": 3201.959,
+  "cash": 4474.4585,
   "open_positions": {
-    "INJUSDT": {
-      "entry_price": 5.219,
-      "quantity": 250.49202,
-      "stop_loss": 5.0853936,
-      "take_profit": 5.4862128,
-      "opened_at": "2026-12-25T20:04:30.775563+00:00",
-      "is_penny": false,
-      "peak_price": 5.282,
-      "trail_pct": 0.0256
-    },
     "ZECUSDT": {
       "entry_price": 829.7,
       "quantity": 0.525217,
