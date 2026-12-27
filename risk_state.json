@@ -1,7 +1,7 @@
 {
   "experiment_start": "2026-07-15",
   "starting_balance": 500.0,
-  "cash": 4516.4658,
+  "cash": 3201.959,
   "open_positions": {
     "INJUSDT": {
       "entry_price": 5.219,
@@ -22,6 +22,16 @@
       "is_penny": false,
       "peak_price": 829.7,
       "trail_pct": 0.045975
+    },
+    "ENAUSDT": {
+      "entry_price": 0.1309,
+      "quantity": 10042.068766,
+      "stop_loss": 0.12736897,
+      "take_profit": 0.13796205,
+      "opened_at": "2026-12-27T10:34:33.506516+00:00",
+      "is_penny": false,
+      "peak_price": 0.1309,
+      "trail_pct": 0.026975
     }
   },
   "day": {
