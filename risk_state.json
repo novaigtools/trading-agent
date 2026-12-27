@@ -1,7 +1,7 @@
 {
   "experiment_start": "2026-07-15",
   "starting_balance": 500.0,
-  "cash": 3540.7478,
+  "cash": 4482.3095,
   "open_positions": {
     "ZECUSDT": {
       "entry_price": 829.7,
@@ -22,17 +22,6 @@
       "is_penny": false,
       "peak_price": 0.1331,
       "trail_pct": 0.026975
-    },
-    "PUMPUSDT": {
-      "entry_price": 0.00333,
-      "quantity": 280393.596683,
-      "stop_loss": 0.00336988,
-      "take_profit": 0.00380319,
-      "opened_at": "2026-12-27T16:04:22.736809+00:00",
-      "is_penny": true,
-      "peak_price": 0.003494,
-      "trail_pct": 0.035525,
-      "trailing": true
     }
   },
   "day": {
