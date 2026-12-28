@@ -10,7 +10,7 @@
       "take_profit": 62.958,
       "opened_at": "2026-12-28T23:34:46.137831+00:00",
       "is_penny": false,
-      "peak_price": 59.96,
+      "peak_price": 60.09,
       "trail_pct": 0.025
     },
     "UNIUSDT": {
@@ -20,7 +20,7 @@
       "take_profit": 4.8413568,
       "opened_at": "2026-12-28T23:34:47.958450+00:00",
       "is_penny": false,
-      "peak_price": 4.567,
+      "peak_price": 4.602,
       "trail_pct": 0.0312
     },
     "AAVEUSDT": {
@@ -30,7 +30,7 @@
       "take_profit": 100.056,
       "opened_at": "2026-12-28T23:34:49.189989+00:00",
       "is_penny": true,
-      "peak_price": 94.9,
+      "peak_price": 95.64,
       "trail_pct": 0.028
     }
   },
