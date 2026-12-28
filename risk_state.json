@@ -1,14 +1,14 @@
 {
   "experiment_start": "2026-07-15",
   "starting_balance": 500.0,
-  "cash": 6181.8763,
+  "cash": 6681.8763,
   "open_positions": {},
   "day": {
-    "date": "2026-12-27",
-    "open_equity": 6234.48
+    "date": "2026-12-28",
+    "open_equity": 6681.88
   },
-  "total_deposited": 6500.0,
-  "deposits_applied": 12,
+  "total_deposited": 7000.0,
+  "deposits_applied": 13,
   "deposits": [
     {
       "date": "2026-10-05",
@@ -56,6 +56,10 @@
     },
     {
       "date": "2026-12-21",
+      "amount": 500.0
+    },
+    {
+      "date": "2026-12-28",
       "amount": 500.0
     }
   ]
