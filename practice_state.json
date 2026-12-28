@@ -10,28 +10,12 @@
    "stop_pct": 0.025,
    "tp_pct": 0.05,
    "opened_at": "2026-12-23T10:34:24+00:00",
-   "checked_ms": 1798466400000,
+   "checked_ms": 1798468200000,
    "cohort": "score:7",
    "score": 7,
    "regime": "NEUTRAL",
    "btc_24h": 4.47,
    "signals": "vol 2.7x avg (+4); 15M MACD hist +0.0001 (+2); BB upper breakout w/ volume (+2); bearish news backdrop (-1); ExtFear 10 confirmed by green 15M (gate passed)"
-  },
-  "PROMUSDT": {
-   "entry_price": 4.372,
-   "stop_loss": 4.1842226,
-   "take_profit": 4.7475548000000005,
-   "peak_price": 4.398,
-   "trail_pct": 0.04295,
-   "stop_pct": 0.043,
-   "tp_pct": 0.0859,
-   "opened_at": "2026-12-27T20:34:21+00:00",
-   "checked_ms": 1798466400000,
-   "cohort": "score:5",
-   "score": 5,
-   "regime": "BULL",
-   "btc_24h": 1.91,
-   "signals": "15M MACD hist +0.0017 (+2); 15M EMA20>EMA50 trend up (+2); BTC regime BULL (+1); ExtFear 16 confirmed by green 15M (gate passed)"
   },
   "ZROUSDT": {
    "entry_price": 0.56,
@@ -42,12 +26,28 @@
    "stop_pct": 0.0507,
    "tp_pct": 0.1014,
    "opened_at": "2026-12-28T04:04:27+00:00",
-   "checked_ms": 1798466400000,
+   "checked_ms": 1798468200000,
    "cohort": "score:5",
    "score": 5,
    "regime": "BEAR",
    "btc_24h": -2.15,
    "signals": "1H RSI 21.73 <25 EXTREME (+5); 15M MACD hist +0.0001 (+2); EMA20<EMA50 on both TFs (-2); ExtFear 13 confirmed by green 15M (gate passed)"
+  },
+  "ARBUSDT": {
+   "entry_price": 0.0961,
+   "stop_loss": 0.0931809625,
+   "take_profit": 0.10193807500000002,
+   "peak_price": 0.0961,
+   "trail_pct": 0.030375,
+   "stop_pct": 0.0304,
+   "tp_pct": 0.0607,
+   "opened_at": "2026-12-28T14:34:29+00:00",
+   "checked_ms": 1798468469610,
+   "cohort": "score:5",
+   "score": 5,
+   "regime": "NEUTRAL",
+   "btc_24h": -2.72,
+   "signals": "1H RSI 24.53 <25 EXTREME (+5); 15M MACD hist +0.0001 (+2); EMA20<EMA50 on both TFs (-2); ExtFear 13 confirmed by green 15M (gate passed)"
   }
  },
  "last_closed": {
@@ -87,6 +87,7 @@
   "HYPEUSDT": "2026-12-28T05:30:00+00:00",
   "LTCUSDT": "2026-12-26T08:15:00+00:00",
   "PAXGUSDT": "2026-12-28T02:15:00+00:00",
-  "ORCAUSDT": "2026-12-28T08:30:00+00:00"
+  "ORCAUSDT": "2026-12-28T08:30:00+00:00",
+  "PROMUSDT": "2026-12-28T14:15:00+00:00"
  }
 }
