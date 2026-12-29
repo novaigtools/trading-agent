@@ -10,28 +10,28 @@
       "take_profit": 62.958,
       "opened_at": "2026-12-28T23:34:46.137831+00:00",
       "is_penny": false,
-      "peak_price": 60.28,
+      "peak_price": 60.31,
       "trail_pct": 0.025
     },
     "UNIUSDT": {
       "entry_price": 4.557,
       "quantity": 439.886522,
-      "stop_loss": 4.6763976,
+      "stop_loss": 4.688992,
       "take_profit": 4.8413568,
       "opened_at": "2026-12-28T23:34:47.958450+00:00",
       "is_penny": false,
-      "peak_price": 4.827,
+      "peak_price": 4.84,
       "trail_pct": 0.0312,
       "trailing": true
     },
     "AAVEUSDT": {
       "entry_price": 94.75,
       "quantity": 10.578168,
-      "stop_loss": 96.38352,
+      "stop_loss": 96.44184,
       "take_profit": 100.056,
       "opened_at": "2026-12-28T23:34:49.189989+00:00",
       "is_penny": true,
-      "peak_price": 99.16,
+      "peak_price": 99.22,
       "trail_pct": 0.028,
       "trailing": true
     }
