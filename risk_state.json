@@ -16,11 +16,11 @@
     "UNIUSDT": {
       "entry_price": 4.557,
       "quantity": 439.886522,
-      "stop_loss": 4.6056752,
+      "stop_loss": 4.6076128,
       "take_profit": 4.8413568,
       "opened_at": "2026-12-28T23:34:47.958450+00:00",
       "is_penny": false,
-      "peak_price": 4.754,
+      "peak_price": 4.756,
       "trail_pct": 0.0312,
       "trailing": true
     },
