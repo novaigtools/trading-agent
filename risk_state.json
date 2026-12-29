@@ -1,7 +1,7 @@
 {
   "experiment_start": "2026-07-15",
   "starting_balance": 500.0,
-  "cash": 3804.7985,
+  "cash": 4824.7455,
   "open_positions": {
     "SOLUSDT": {
       "entry_price": 59.96,
@@ -12,17 +12,6 @@
       "is_penny": false,
       "peak_price": 60.38,
       "trail_pct": 0.025
-    },
-    "AAVEUSDT": {
-      "entry_price": 94.75,
-      "quantity": 10.578168,
-      "stop_loss": 96.44184,
-      "take_profit": 100.056,
-      "opened_at": "2026-12-28T23:34:49.189989+00:00",
-      "is_penny": true,
-      "peak_price": 99.22,
-      "trail_pct": 0.028,
-      "trailing": true
     }
   },
   "day": {
