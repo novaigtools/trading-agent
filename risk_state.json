@@ -1,19 +1,8 @@
 {
   "experiment_start": "2026-07-15",
   "starting_balance": 500.0,
-  "cash": 5248.8677,
-  "open_positions": {
-    "SUIUSDT": {
-      "entry_price": 0.5716,
-      "quantity": 2495.271611,
-      "stop_loss": 0.5528801,
-      "take_profit": 0.6090398,
-      "opened_at": "2026-12-31T12:34:26.298617+00:00",
-      "is_penny": false,
-      "peak_price": 0.5758,
-      "trail_pct": 0.03275
-    }
-  },
+  "cash": 6614.2803,
+  "open_positions": {},
   "day": {
     "date": "2026-12-31",
     "open_equity": 6846.02
