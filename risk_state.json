@@ -6,12 +6,13 @@
     "SOLUSDT": {
       "entry_price": 59.96,
       "quantity": 33.431669,
-      "stop_loss": 58.461,
+      "stop_loss": 60.47925,
       "take_profit": 62.958,
       "opened_at": "2026-12-28T23:34:46.137831+00:00",
       "is_penny": false,
-      "peak_price": 61.39,
-      "trail_pct": 0.025
+      "peak_price": 62.03,
+      "trail_pct": 0.025,
+      "trailing": true
     }
   },
   "day": {
