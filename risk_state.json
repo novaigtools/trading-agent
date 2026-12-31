@@ -1,18 +1,8 @@
 {
   "experiment_start": "2026-07-15",
   "starting_balance": 500.0,
-  "cash": 4079.1514,
+  "cash": 6074.8143,
   "open_positions": {
-    "XRPUSDT": {
-      "entry_price": 0.7751,
-      "quantity": 2643.262175,
-      "stop_loss": 0.7557225,
-      "take_profit": 0.813855,
-      "opened_at": "2026-12-31T01:04:32.761040+00:00",
-      "is_penny": false,
-      "peak_price": 0.777,
-      "trail_pct": 0.025
-    },
     "BONKUSDT": {
       "entry_price": 2.01e-06,
       "quantity": 356754915.638638,
