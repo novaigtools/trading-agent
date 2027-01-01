@@ -10,28 +10,12 @@
    "stop_pct": 0.025,
    "tp_pct": 0.05,
    "opened_at": "2026-12-23T10:34:24+00:00",
-   "checked_ms": 1798806600000,
+   "checked_ms": 1798847100000,
    "cohort": "score:7",
    "score": 7,
    "regime": "NEUTRAL",
    "btc_24h": 4.47,
    "signals": "vol 2.7x avg (+4); 15M MACD hist +0.0001 (+2); BB upper breakout w/ volume (+2); bearish news backdrop (-1); ExtFear 10 confirmed by green 15M (gate passed)"
-  },
-  "GRAMUSDT": {
-   "entry_price": 0.691,
-   "stop_loss": 0.670909175,
-   "take_profit": 0.7311816499999999,
-   "peak_price": 0.71,
-   "trail_pct": 0.029075000000000004,
-   "stop_pct": 0.0291,
-   "tp_pct": 0.0582,
-   "opened_at": "2026-12-30T22:34:44+00:00",
-   "checked_ms": 1798806600000,
-   "cohort": "score:5",
-   "score": 5,
-   "regime": "BULL",
-   "btc_24h": 3.13,
-   "signals": "15M MACD hist +0.0001 (+2); 15M EMA20>EMA50 trend up (+2); BTC regime BULL (+1); ExtFear 10 confirmed by green 15M (gate passed)"
   },
   "RWUSDUSDT": {
    "entry_price": 1.0001,
@@ -42,44 +26,12 @@
    "stop_pct": 0.025,
    "tp_pct": 0.05,
    "opened_at": "2026-12-31T10:04:29+00:00",
-   "checked_ms": 1798806600000,
+   "checked_ms": 1798847100000,
    "cohort": "score:6",
    "score": 6,
    "regime": "BULL",
    "btc_24h": 4.55,
    "signals": "vol 2.2x avg (+4); 15M EMA20>EMA50 trend up (+2); BTC regime BULL (+1); bearish news backdrop (-1); ExtFear 19 confirmed by green 15M (gate passed)"
-  },
-  "HYPEUSDT": {
-   "entry_price": 70.43,
-   "stop_loss": 68.66925,
-   "take_profit": 73.95150000000001,
-   "peak_price": 72.28,
-   "trail_pct": 0.025,
-   "stop_pct": 0.025,
-   "tp_pct": 0.05,
-   "opened_at": "2027-01-01T08:34:25+00:00",
-   "checked_ms": 1798806600000,
-   "cohort": "score:7",
-   "score": 7,
-   "regime": "NEUTRAL",
-   "btc_24h": -3.28,
-   "signals": "vol 3.2x avg (+4); 15M MACD hist +0.0011 (+2); 15M EMA20>EMA50 trend up (+2); bearish news backdrop (-1); ExtFear 19 confirmed by green 15M (gate passed)"
-  },
-  "HBARUSDT": {
-   "entry_price": 0.04403,
-   "stop_loss": 0.04292925,
-   "take_profit": 0.0462315,
-   "peak_price": 0.04408,
-   "trail_pct": 0.025,
-   "stop_pct": 0.025,
-   "tp_pct": 0.05,
-   "opened_at": "2027-01-01T11:34:23+00:00",
-   "checked_ms": 1798806600000,
-   "cohort": "score:7",
-   "score": 7,
-   "regime": "NEUTRAL",
-   "btc_24h": -3.02,
-   "signals": "vol 2.3x avg (+4); 15M MACD hist +0.0001 (+2); 15M EMA20>EMA50 trend up (+2); bearish news backdrop (-1); ExtFear 19 confirmed by green 15M (gate passed)"
   }
  },
  "last_closed": {
@@ -113,7 +65,7 @@
   "ASTERUSDT": "2026-12-26T03:00:00+00:00",
   "TAOUSDT": "2026-12-30T05:45:00+00:00",
   "PENGUUSDT": "2026-12-26T04:30:00+00:00",
-  "HYPEUSDT": "2026-12-31T03:30:00+00:00",
+  "HYPEUSDT": "2027-01-01T21:15:00+00:00",
   "LTCUSDT": "2026-12-31T15:45:00+00:00",
   "PAXGUSDT": "2026-12-31T02:45:00+00:00",
   "ORCAUSDT": "2026-12-28T08:30:00+00:00",
@@ -123,7 +75,8 @@
   "MEMEUSDT": "2026-12-30T19:15:00+00:00",
   "ARKMUSDT": "2026-12-31T00:30:00+00:00",
   "ZAMAUSDT": "2026-12-31T06:00:00+00:00",
-  "HBARUSDT": "2026-12-31T07:15:00+00:00",
-  "DASHUSDT": "2026-12-31T15:45:00+00:00"
+  "HBARUSDT": "2027-01-01T21:15:00+00:00",
+  "DASHUSDT": "2026-12-31T15:45:00+00:00",
+  "GRAMUSDT": "2027-01-01T23:15:00+00:00"
  }
 }
